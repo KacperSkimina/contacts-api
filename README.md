@@ -2,7 +2,7 @@
 
 Projekt realizujący bezpieczne REST API do zarządzania bazą kontaktów.
 
-## 🚀 Funkcjonalności (Realizacja wymagań na 4.0 - 5.0)
+## 🚀 Funkcjonalności 
 
 1. **Pełny CRUD**: Kompletna obsługa metod HTTP (GET, POST, PUT, DELETE).
 2. **Bezpieczeństwo i Autoryzacja**:
